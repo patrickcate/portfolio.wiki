@@ -1,0 +1,1 @@
+Uses [GitHub Changelog Generator](https://github.com/skywinder/Github-Changelog-Generator) to automatically generate a changelog when run.
