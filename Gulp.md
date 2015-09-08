@@ -14,5 +14,5 @@ For development [Gulp](http://gulpjs.com) is used extensively to run tasks and p
  * [imagemin-pngcrush](https://www.npmjs.com/package/imagemin-pngcrush)
  * [imagemin-mozjpeg](https://www.npmjs.com/package/imagemin-mozjpeg)
 * [gulp-image-resize](https://www.npmjs.com/package/gulp-image-resize)
-* [RequireJS](http://requirejs.org/)
 * [gulp-run-seq](https://www.npmjs.com/package/gulp-run-seq)
+* [RequireJS](http://requirejs.org/)
